@@ -1,0 +1,15 @@
+{
+    "name": "Label Generator",
+    "short_name": "LabelApp",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#e5e7eb",
+    "theme_color": "#2563eb",
+    "icons":[
+        {
+            "src": "icon.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
